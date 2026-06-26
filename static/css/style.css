@@ -164,6 +164,11 @@ section{
     margin-bottom:10px;
 }
 
+.research-card h3 a{
+    text-decoration: none;
+    color: inherit;
+}
+
 .members-grid{
 
     display:grid;
