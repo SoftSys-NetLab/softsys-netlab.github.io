@@ -1,0 +1,17 @@
+---
+title: "{{ title }}"
+
+year: {{ year }}
+
+venue: {{ venue }}
+
+authors:
+{% for author in authors %}
+  - {{ author }}
+{% endfor %}
+
+tags:
+{% for tag in tags %}
+  - {{ tag }}
+{% endfor %}
+---

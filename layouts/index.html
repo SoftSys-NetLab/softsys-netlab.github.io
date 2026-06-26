@@ -112,6 +112,22 @@
     </div>
 </section>
 
+<section id="publications">
+    <div class="container">
+        <div class="section-title">
+            <h2>Publicações Recentes</h2>
+        </div>
+
+        {{ range (where .Site.RegularPages "Section" "publications") }}
+        <div class="publication">
+            <h3>{{ .Title }}</h3>
+            <p>{{ delimit .Params.Authors ", " }} — {{ .Params.Venue }}</p>
+            <div><a href="" target="_blank">PDF</a> | <a href="" target="_blank">Link</a></div>
+        </div>
+        {{ end }}
+
+    </div>
+</section>
 
 <section id="contact">
     <div class="container">
