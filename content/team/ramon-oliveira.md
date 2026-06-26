@@ -1,7 +1,7 @@
 ---
 title: 'Ramon Oliveira'
 date: 2026-06-26T04:20:30-03:00
-draft: true
+draft: false
 
 role: 'Doutorado (Colaborador)'
 weight: 3

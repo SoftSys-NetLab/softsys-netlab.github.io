@@ -1,7 +1,7 @@
 ---
 title: 'Andreia Felix'
 date: 2026-06-26T04:18:11-03:00
-draft: true
+draft: false
 
 role: 'Doutorado'
 weight: 3

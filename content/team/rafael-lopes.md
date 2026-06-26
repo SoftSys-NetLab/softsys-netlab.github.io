@@ -1,7 +1,7 @@
 ---
 title: 'Rafael Lopes'
 date: 2026-06-26T04:24:49-03:00
-draft: true
+draft: false
 
 role: 'Mestrado (Colaborador)'
 weight: 4

@@ -1,7 +1,7 @@
 ---
 title: 'Adriel Rodrigues'
 date: 2026-06-24T16:54:22-03:00
-draft: true
+draft: false
 
 role: 'Doutorado'
 weight: 2

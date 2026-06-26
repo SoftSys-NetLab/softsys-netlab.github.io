@@ -1,7 +1,7 @@
 ---
 title: 'Paulo Oliveira'
 date: 2026-06-26T04:19:28-03:00
-draft: true
+draft: false
 
 role: 'Doutorado'
 weight: 3

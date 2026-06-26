@@ -1,7 +1,7 @@
 ---
 title: 'Christian Barry'
 date: 2026-06-26T04:22:18-03:00
-draft: true
+draft: false
 
 role: 'Mestrado'
 weight: 4

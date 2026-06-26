@@ -1,7 +1,7 @@
 ---
 title: 'Kevin Omori'
 date: 2026-06-26T04:24:11-03:00
-draft: true
+draft: false
 
 role: 'Mestrado'
 weight: 4

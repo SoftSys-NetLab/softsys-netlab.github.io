@@ -1,7 +1,7 @@
 ---
 title: 'Eduardo Cavalcanti'
 date: 2026-06-26T04:23:25-03:00
-draft: true
+draft: false
 
 role: 'Mestrado'
 weight: 4

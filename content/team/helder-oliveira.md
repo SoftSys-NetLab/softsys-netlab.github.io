@@ -1,7 +1,7 @@
 ---
 title: 'Helder Oliveira'
 date: 2026-06-24T16:54:13-03:00
-draft: true
+draft: false
 
 role: 'Professor'
 weight: 1

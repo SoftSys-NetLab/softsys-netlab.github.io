@@ -1,7 +1,7 @@
 ---
 title: 'Gabriel Rossini'
 date: 2026-06-26T04:26:35-03:00
-draft: true
+draft: false
 
 role: 'Graduação'
 weight: 5
