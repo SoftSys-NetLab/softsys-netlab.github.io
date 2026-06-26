@@ -1,0 +1,83 @@
+# --------------------------------------------------
+# Hugo
+# --------------------------------------------------
+
+.hugo_build.lock
+resources/_gen/
+
+# Se o deploy for feito via GitHub Actions,
+# não versione o site gerado.
+public/
+
+# Caso utilize docs/ para deploy manual,
+# remova o comentário da linha abaixo.
+# docs/
+
+# --------------------------------------------------
+# Sistema Operacional
+# --------------------------------------------------
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --------------------------------------------------
+# VS Code
+# --------------------------------------------------
+
+.vscode/
+
+# Se desejar compartilhar configurações da equipe,
+# remova a linha acima e ignore apenas:
+# .vscode/settings.json
+# .vscode/tasks.json
+# .vscode/launch.json
+
+# --------------------------------------------------
+# IntelliJ / JetBrains
+# --------------------------------------------------
+
+.idea/
+
+# --------------------------------------------------
+# Logs
+# --------------------------------------------------
+
+*.log
+
+# --------------------------------------------------
+# Arquivos temporários
+# --------------------------------------------------
+
+*.tmp
+*.swp
+*.swo
+*~
+
+# --------------------------------------------------
+# Python (caso utilize scripts para BibTeX)
+# --------------------------------------------------
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --------------------------------------------------
+# Node (caso use ferramentas frontend)
+# --------------------------------------------------
+
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Remova esta linha se decidir versionar o lock
+# (recomendado quando o projeto usa Node).
+yarn.lock
+pnpm-lock.yaml
+
+# --------------------------------------------------
+# Cache
+# --------------------------------------------------
+
+.cache/

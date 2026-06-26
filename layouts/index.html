@@ -1,0 +1,138 @@
+{{ define "main" }}
+
+
+<section class="hero">
+    <div class="hero-content">
+        
+        <h1>SoftSys Networks Lab</h1>
+        
+        <p>
+            Research group focused on Computer Networks,
+            Optical Networks, Resource Allocation,
+            Artificial Intelligence for Networking,
+            Cloud/Fog Computing and Future Internet Architectures.
+        </p>
+        
+    </div>
+</section>
+
+<section id="sobre">
+    <div class="container">
+        <div class="section-title">
+            <h2>Sobre o Grupo</h2>
+        </div>
+
+        <div class="about">
+            <p>
+            O SoftSys Networks Lab desenvolve pesquisas em
+            redes de computadores modernas, redes ópticas,
+            computação distribuída e inteligência artificial,
+            buscando soluções para os desafios das futuras
+            infraestruturas de comunicação.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<h1>{{ .Content }}</h1>
+
+<section id="pesquisa">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Áreas de Pesquisa</h2>
+        </div>
+
+        <div class="research-grid">
+        {{ range where .Site.RegularPages "Section" "projects" }}
+
+            <div class="research-card">
+                <i class={{ .Params.icon }}></i>
+                <h3>{{ .Title }}</h3>
+                <p>{{ .Summary }}</p>
+            </div>
+
+        {{ else }}
+            <p>Nenhum projeto encontrado.</p>
+        {{ end }}
+        </div>
+    </div>
+</section>
+
+
+<section id="membros">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Integrantes</h2>
+        </div>
+        
+        <div class="members-grid">
+        {{ range (where .Site.RegularPages "Section" "team").ByWeight }}
+
+            <div class="member-card">
+                <div class="member-photo">
+                    <img src="{{ .Params.photo }}">
+                </div>
+
+                <h3>{{ .Title }}</h3>
+                
+                <span class="role">
+                    {{ .Params.role }}
+                </span>
+
+                <p class="description">
+                    {{ .Params.description }}
+                </p>
+
+                <div class="tags">
+                    {{ range .Params.tags }}
+                        <span>{{ . }}</span>
+                    {{ end }}
+                </div>
+
+                <div class="social-links">
+                        <a href= {{ .Params.links.scholar }}><i class="fas fa-graduation-cap"></i></a>
+                        <a href="{{ .Params.links.lattes }}"><i class="fas fa-book"></i></a>
+                        <a href="{{ .Params.links.orcid }}"><i class="fab fa-orcid"></i></a>
+                        <a href="{{ .Params.links.github }}"><i class="fab fa-github"></i></a>
+                        <a href="{{ .Params.links.linkedin }}"><i class="fab fa-linkedin"></i></a>
+                        <a href="{{ .Params.links.email }}"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+
+        {{ else }}
+            <p>Nenhum integrante encontrado.</p>
+        {{ end }}
+
+        </div>
+
+    </div>
+</section>
+
+
+<section id="contato">
+    <div class="container">
+        <div class="section-title">
+            <h2>Contato</h2>
+        </div>
+
+        <div class="about">
+            <p>
+                📧 @ime.usp.br
+            </p>
+
+            <p>
+                🏛 Universidade de São Paulo (USP)
+            </p>
+
+            <p>
+                📍 IME-USP | CCSL | Bloco C
+            </p>
+        </div>
+    </div>
+</section>
+
+{{ end }}

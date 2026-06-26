@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ .Site.Title }}</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">
+                SoftSys NetLab
+            </div>
+
+            <div class="nav-links">
+                <a href="#sobre">Sobre</a>
+                <a href="#projects">Pesquisa</a>
+                <a href="#team">Integrantes</a>
+                <a href="#publications">Publicações</a>
+                <a href="#contato">Contato</a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main>
+    {{ block "main" . }}
+    {{ end }}    
+</main>
+
+<footer>
+    <p>© SoftSys NetLab</p>
+</footer>
+
+</body>
+</html>
